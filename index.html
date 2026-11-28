@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Chai Theory | A Cup Full of Happiness</title>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+<style>
+
+@keyframes bellShake {
+    0%, 100% {
+        transform: rotate(0deg) translateY(0);
+    }
+    10% {
+        transform: rotate(-12deg) translateY(-3px);
+    }
+    20% {
+        transform: rotate(12deg) translateY(-5px);
+    }
+    30% {
+        transform: rotate(-10deg) translateY(-3px);
+    }
+    40% {
+        transform: rotate(10deg) translateY(-5px);
+    }
+    50% {
+        transform: rotate(-6deg) translateY(-2px);
+    }
+    60% {
+        transform: rotate(6deg) translateY(0);
+    }
+    70% {
+        transform: rotate(-3deg) translateY(-2px);
+    }
+    80% {
+        transform: rotate(3deg) translateY(0);
+    }
+    90% {
+        transform: rotate(-2deg) translateY(-1px);
+    }
+}
+
+.bell-animation {
+    animation: bellShake 2s ease-in-out infinite;
+    transform-origin: top center;
+}
+
+
+@keyframes bellFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.bell-float {
+    animation: bellFloat 2.5s ease-in-out infinite;
+}
+
+
+@keyframes bellRing {
+    0% {
+        transform: scale(1);
+        opacity: 0.7;
+    }
+
+    70% {
+        transform: scale(1.7);
+        opacity: 0;
+    }
+
+    100% {
+        transform: scale(1.7);
+        opacity: 0;
+    }
+}
+
+.bell-ring {
+    animation: bellRing 2s ease-out infinite;
+}
+
+
+@keyframes bellGlow {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(166, 75, 42, 0.45);
+    }
+
+    50% {
+        box-shadow: 0 0 0 12px rgba(166, 75, 42, 0);
+    }
+}
+
+.bell-glow {
+    animation: bellGlow 2s ease-out infinite;
+}
+
+</style>
+
+</head>
+
+<body class="bg-[#fffaf2] text-[#35251e] dark:bg-[#211914] dark:text-white">
+
+    <!-- HEADER -->
+    <header class="bg-[#fffaf2] dark:bg-[#211914] border-b border-[#eadbca] dark:border-[#49382d]">
+        <div class="max-w-[1320px] mx-auto px-5 py-4 flex flex-wrap justify-between items-center gap-4">
+
+            <a href="index.html" class="text-2xl md:text-3xl font-bold text-[#a64b2a]">
+                <i class="fa-solid fa-mug-hot"></i>
+                The Chai Theory
+            </a>
+
+            <nav class="flex flex-wrap items-center gap-4 md:gap-7 text-sm md:text-base font-semibold">
+                <a href="index.html" class="text-[#a64b2a] hover:text-[#d17b42] transition">Home</a>
+                <a href="menu.html" class="hover:text-[#a64b2a] transition">Our Menu</a>
+                <a href="gallery.html" class="hover:text-[#a64b2a] transition">Gallery</a>
+                <a href="about.html" class="hover:text-[#a64b2a] transition">About</a>
+                <a href="contact.html" class="hover:text-[#a64b2a] transition">Contact</a>
+            </nav>
+
+            <a href="menu.html"
+                class="bg-[#a64b2a] text-white px-5 py-3 rounded-full hover:bg-[#71351f] transition">
+                Explore Menu <i class="fa-solid fa-arrow-right ml-1"></i>
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="max-w-[1320px] mx-auto px-5 py-12 md:py-20 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+
+            <div>
+                <span class="inline-block bg-[#f4e3d2] text-[#a64b2a] px-4 py-2 rounded-full text-sm font-semibold">
+                    <i class="fa-solid fa-star"></i> Your everyday happy place
+                </span>
+
+                <h1 class="text-4xl md:text-6xl font-bold mt-6">
+                    A little sip of
+                    <span class="text-[#a64b2a]">happiness</span>
+                    in every cup.
+                </h1>
+
+                <p class="text-[#806b5d] dark:text-[#d4c2b2] text-base md:text-lg mt-5">
+                    From adrak wali chai to freshly brewed coffee, discover
+                    your favourite flavours at The Chai Theory. Good food,
+                    warm conversations and beautiful moments start here.
+                </p>
+
+                <div class="flex flex-wrap gap-4 mt-8">
+                    <a href="menu.html"
+                        class="bg-[#a64b2a] text-white px-7 py-3 rounded-full hover:bg-[#71351f] hover:-translate-y-1 transition">
+                        View Our Menu
+                    </a>
+
+                    <a href="contact.html"
+                        class="border border-[#a64b2a] text-[#a64b2a] dark:text-[#f0b28f] px-7 py-3 rounded-full hover:bg-[#a64b2a] hover:text-white transition">
+                        Visit Our Cafe
+                    </a>
+                </div>
+
+                <div class="flex flex-wrap gap-8 mt-10">
+                    <div>
+                        <h3 class="text-2xl font-bold text-[#a64b2a]">4.9/5</h3>
+                        <p class="text-sm text-[#806b5d] dark:text-[#d4c2b2]">Customer Rating</p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-2xl font-bold text-[#a64b2a]">25+</h3>
+                        <p class="text-sm text-[#806b5d] dark:text-[#d4c2b2]">Menu Choices</p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-2xl font-bold text-[#a64b2a]">1000+</h3>
+                        <p class="text-sm text-[#806b5d] dark:text-[#d4c2b2]">Happy Guests</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative">
+                <img
+                    src="assets/images/1.jpg"
+                    alt="Freshly prepared coffee served in a cozy cafe"
+                    class="w-full h-[350px] md:h-[520px] object-cover rounded-3xl shadow-xl hover:scale-105 transition duration-500">
+
+                <div class="absolute bottom-5 left-5 bg-white text-[#35251e] p-4 rounded-xl shadow-xl">
+                    <p class="font-bold text-lg">Made with love</p>
+                    <p class="text-sm text-gray-600">Served with a smile ☕</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Highlight -->
+        <section class="bg-[#f3e6d8] dark:bg-[#30231c] py-14">
+            <div class="max-w-[1320px] mx-auto px-5">
+
+                <div class="text-center mb-10">
+                    <p class="text-[#a64b2a] font-semibold">WHY PEOPLE LOVE US</p>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-3">
+                        More than just a cafe
+                    </h2>
+                    <p class="text-[#806b5d] dark:text-[#d4c2b2] mt-3">
+                        Every little detail is made to make your day better.
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-6">
+
+                    <article class="bg-[#fffaf2] dark:bg-[#211914] p-7 rounded-2xl text-center flex-1 min-w-[230px] max-w-[280px] hover:-translate-y-2 transition shadow-md">
+                        <i class="fa-solid fa-leaf text-4xl text-[#a64b2a]"></i>
+                        <h3 class="text-xl font-bold mt-4">Fresh Ingredients</h3>
+                        <p class="text-[#806b5d] dark:text-[#d4c2b2] mt-2">
+                            Freshly prepared food with quality ingredients.
+                        </p>
+                    </article>
+
+                    <article class="bg-[#fffaf2] dark:bg-[#211914] p-7 rounded-2xl text-center flex-1 min-w-[230px] max-w-[280px] hover:-translate-y-2 transition shadow-md">
+                        <i class="fa-solid fa-mug-hot text-4xl text-[#a64b2a]"></i>
+                        <h3 class="text-xl font-bold mt-4">Special Chai</h3>
+                        <p class="text-[#806b5d] dark:text-[#d4c2b2] mt-2">
+                            Traditional Indian chai with our special touch.
+                        </p>
+                    </article>
+
+                    <article class="bg-[#fffaf2] dark:bg-[#211914] p-7 rounded-2xl text-center flex-1 min-w-[230px] max-w-[280px] hover:-translate-y-2 transition shadow-md">
+                        <i class="fa-solid fa-couch text-4xl text-[#a64b2a]"></i>
+                        <h3 class="text-xl font-bold mt-4">Cozy Ambience</h3>
+                        <p class="text-[#806b5d] dark:text-[#d4c2b2] mt-2">
+                            A comfortable place to relax and connect.
+                        </p>
+                    </article>
+
+                    <article class="bg-[#fffaf2] dark:bg-[#211914] p-7 rounded-2xl text-center flex-1 min-w-[230px] max-w-[280px] hover:-translate-y-2 transition shadow-md">
+                        <i class="fa-solid fa-heart text-4xl text-[#a64b2a]"></i>
+                        <h3 class="text-xl font-bold mt-4">Made with Love</h3>
+                        <p class="text-[#806b5d] dark:text-[#d4c2b2] mt-2">
+                            Every cup and plate gets personal attention.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Popular Menu -->
+        <section class="max-w-[1320px] mx-auto px-5 py-16">
+
+            <div class="flex flex-wrap justify-between items-end gap-5 mb-10">
+                <div>
+                    <p class="text-[#a64b2a] font-semibold">A TASTE YOU WILL REMEMBER</p>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-2">Customer Favourites</h2>
+                    <p class="text-[#806b5d] dark:text-[#d4c2b2] mt-2">
+                        A few delicious reasons to visit us.
+                    </p>
+                </div>
+
+                <a href="menu.html" class="text-[#a64b2a] font-bold hover:underline">
+                    See Full Menu <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <article class="bg-white dark:bg-[#30231c] rounded-2xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-2 transition">
+                    <div class="overflow-hidden">
+                        <img src="assets/images/2.jpg"
+                            alt="Traditional Indian masala chai in a cup"
+                            class="w-full h-64 object-cover hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-5">
+                        <div class="flex justify-between items-center gap-3">
+                            <h3 class="text-xl font-bold">Masala Chai</h3>
+                            <span class="text-[#a64b2a] font-bold">₹60</span>
+                        </div>
+                        <p class="text-[#806b5d] dark:text-[#d4c2b2] mt-2">
+                            A warm cup of Indian tea with aromatic spices.
+                        </p>
+                        <p class="text-sm text-[#a64b2a] mt-4">
+                            <i class="fa-solid fa-fire"></i> Customer Favourite
+                        </p>
+                    </div>
+                </article>
+
+                <article class="bg-white dark:bg-[#30231c] rounded-2xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-2 transition">
+                    <div class="overflow-hidden">
+                        <img src="assets/images/3.jpg"
+                            alt="Iced coffee served in a glass"
+                            class="w-full h-64 object-cover hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-5">
+                        <div class="flex justify-between items-center gap-3">
+                            <h3 class="text-xl font-bold">Cold Coffee</h3>
+                            <span class="text-[#a64b2a] font-bold">₹140</span>
+                        </div>
+                        <p class="text-[#806b5d] dark:text-[#d4c2b2] mt-2">
+                            Smooth, chilled coffee for your refreshing break.
+                        </p>
+                        <p class="text-sm text-[#a64b2a] mt-4">
+                            <i class="fa-solid fa-snowflake"></i> Best Seller
+                        </p>
+                    </div>
+                </article>
+
+                <article class="bg-white dark:bg-[#30231c] rounded-2xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-2 transition">
+                    <div class="overflow-hidden">
+                        <img src="assets/images/4.jpg"
+                            alt="Fresh grilled sandwich served on a plate"
+                            class="w-full h-64 object-cover hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-5">
+                        <div class="flex justify-between items-center gap-3">
+                            <h3 class="text-xl font-bold">Grilled Sandwich</h3>
+                            <span class="text-[#a64b2a] font-bold">₹120</span>
+                        </div>
+                        <p class="text-[#806b5d] dark:text-[#d4c2b2] mt-2">
+                            Crispy bread filled with fresh vegetables and cheese.
+                        </p>
+                        <p class="text-sm text-[#a64b2a] mt-4">
+                            <i class="fa-solid fa-utensils"></i> Freshly Made
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- why choose us -->
+        <section class="bg-[#a64b2a] text-white py-16">
+            <div class="max-w-[1320px] mx-auto px-5">
+
+                <div class="text-center mb-10">
+                    <p class="text-[#f6d7bd]">THE CHAI THEORY EXPERIENCE</p>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-3">Why Choose Us?</h2>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-8">
+
+                    <div class="flex items-center gap-4 flex-1 min-w-[240px] max-w-[350px]">
+                        <div class="bg-white text-[#a64b2a] rounded-full w-14 h-14 flex items-center justify-center text-2xl">
+                            <i class="fa-solid fa-mug-saucer"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">Quality Every Time</h3>
+                            <p class="text-sm text-[#f6d7bd]">Consistent taste in every serving.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-4 flex-1 min-w-[240px] max-w-[350px]">
+                        <div class="bg-white text-[#a64b2a] rounded-full w-14 h-14 flex items-center justify-center text-2xl">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">Quick Service</h3>
+                            <p class="text-sm text-[#f6d7bd]">Fresh food without long waiting.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-4 flex-1 min-w-[240px] max-w-[350px]">
+                        <div class="bg-white text-[#a64b2a] rounded-full w-14 h-14 flex items-center justify-center text-2xl">
+                            <i class="fa-solid fa-people-group"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">Friendly Space</h3>
+                            <p class="text-sm text-[#f6d7bd]">Perfect for friends and family.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Testimonial -->
+        <section class="max-w-[1320px] mx-auto px-5 py-16">
+
+            <div class="text-center mb-10">
+                <p class="text-[#a64b2a] font-semibold">KIND WORDS</p>
+                <h2 class="text-3xl md:text-4xl font-bold mt-2">What Our Guests Say</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+
+                <article class="bg-white dark:bg-[#30231c] rounded-2xl p-7 shadow-md">
+                    <div class="text-[#d18a32] text-lg">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="mt-4 text-[#806b5d] dark:text-[#d4c2b2]">
+                        "The masala chai is absolutely amazing. The ambience is
+                        peaceful and the staff is very friendly."
+                    </p>
+                    <h3 class="font-bold mt-5">Aarav Sharma</h3>
+                    <p class="text-sm text-[#a64b2a]">Regular Guest</p>
+                </article>
+
+                <article class="bg-white dark:bg-[#30231c] rounded-2xl p-7 shadow-md">
+                    <div class="text-[#d18a32] text-lg">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="mt-4 text-[#806b5d] dark:text-[#d4c2b2]">
+                        "A perfect place to catch up with friends. Loved the
+                        cold coffee and delicious sandwiches."
+                    </p>
+                    <h3 class="font-bold mt-5">Meera Joshi</h3>
+                    <p class="text-sm text-[#a64b2a]">Happy Customer</p>
+                </article>
+
+                <article class="bg-white dark:bg-[#30231c] rounded-2xl p-7 shadow-md">
+                    <div class="text-[#d18a32] text-lg">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="mt-4 text-[#806b5d] dark:text-[#d4c2b2]">
+                        "Beautiful cafe, tasty food and reasonable prices.
+                        Definitely coming back again!"
+                    </p>
+                    <h3 class="font-bold mt-5">Rohan Verma</h3>
+                    <p class="text-sm text-[#a64b2a]">Happy Customer</p>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- comesay hello -->
+        <section class="bg-[#f3e6d8] dark:bg-[#30231c] py-14">
+            <div class="max-w-[1320px] mx-auto px-5 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+
+                <div>
+                    <p class="text-[#a64b2a] font-semibold">COME SAY HELLO</p>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-3">Your table is waiting!</h2>
+                    <p class="text-[#806b5d] dark:text-[#d4c2b2] mt-4">
+                        Bring your friends, bring your family, or simply bring
+                        yourself. We have a cup waiting just for you.
+                    </p>
+
+                    <a href="contact.html"
+                        class="inline-block bg-[#a64b2a] text-white px-7 py-3 rounded-full mt-7 hover:bg-[#71351f] transition">
+                        Find Our Cafe <i class="fa-solid fa-location-dot ml-1"></i>
+                    </a>
+                </div>
+
+                <div class="bg-[#fffaf2] dark:bg-[#211914] p-7 md:p-10 rounded-2xl shadow-md">
+                    <h3 class="text-2xl font-bold mb-6">
+                        <i class="fa-regular fa-clock text-[#a64b2a]"></i>
+                        Opening Hours
+                    </h3>
+
+                    <div class="flex justify-between gap-4 border-b border-[#eadbca] dark:border-[#49382d] py-4">
+                        <span>Monday - Friday</span>
+                        <span class="font-bold">9:00 AM - 10:00 PM</span>
+                    </div>
+
+                    <div class="flex justify-between gap-4 border-b border-[#eadbca] dark:border-[#49382d] py-4">
+                        <span>Saturday</span>
+                        <span class="font-bold">9:00 AM - 11:00 PM</span>
+                    </div>
+
+                    <div class="flex justify-between gap-4 py-4">
+                        <span>Sunday</span>
+                        <span class="font-bold">10:00 AM - 11:00 PM</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="bg-[#35251e] text-white">
+        <div class="max-w-[1320px] mx-auto px-5 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+
+            <div>
+                <h2 class="text-2xl font-bold text-[#f0b28f]">
+                    <i class="fa-solid fa-mug-hot"></i> The Chai Theory
+                </h2>
+                <p class="text-gray-300 mt-4">
+                    A cup of chai, a little happiness and memories worth keeping.
+                    Visit us for your everyday cafe moments.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-bold mb-4">Quick Links</h3>
+                <div class="flex flex-col gap-3 text-gray-300">
+                    <a href="index.html" class="hover:text-[#f0b28f]">Home</a>
+                    <a href="menu.html" class="hover:text-[#f0b28f]">Our Menu</a>
+                    <a href="gallery.html" class="hover:text-[#f0b28f]">Gallery</a>
+                    <a href="about.html" class="hover:text-[#f0b28f]">About Us</a>
+                    <a href="contact.html" class="hover:text-[#f0b28f]">Contact</a>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-bold mb-4">Contact Us</h3>
+                <p class="text-gray-300 mb-3">
+                    <i class="fa-solid fa-location-dot text-[#f0b28f] mr-2"></i>
+                    C-Scheme, Jaipur, Rajasthan
+                </p>
+                <p class="text-gray-300 mb-3">
+                    <i class="fa-solid fa-phone text-[#f0b28f] mr-2"></i>
+                    +91 98765 43210
+                </p>
+                <p class="text-gray-300">
+                    <i class="fa-solid fa-envelope text-[#f0b28f] mr-2"></i>
+                    hello@thechaitheory.in
+                </p>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-bold mb-4">Follow Us</h3>
+                <div class="flex gap-4 text-2xl">
+                    <a href="#" aria-label="Instagram" class="hover:text-[#f0b28f]"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook" class="hover:text-[#f0b28f]"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="YouTube" class="hover:text-[#f0b28f]"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+                <p class="text-gray-300 mt-4">Good conversations start with a good cup.</p>
+            </div>
+
+        </div>
+
+        <div class="border-t border-[#594337] text-center py-5 px-4 text-gray-300 text-sm">
+            © 2026 The Chai Theory. All Rights Reserved.
+        </div>
+    </footer>
+
+
+    <!-- BELL ANIMATION -->
+    <div class="fixed bottom-6 right-6 z-50 bell-float">
+
+        <!-- RING EFFECT -->
+        <div class="absolute inset-0 rounded-full border-2 border-[#a64b2a] bell-ring"></div>
+
+        <!-- SMALL BACKGROUND + BIG BELL -->
+        <div class="relative bg-[#a64b2a] text-white w-14 h-14 rounded-full flex items-center justify-center shadow-xl bell-glow">
+
+            <i class="fa-solid fa-bell text-3xl bell-animation"></i>
+
+        </div>
+
+    </div>
+
+
+</body>
+</html>
